@@ -1,4 +1,4 @@
-// task 4 - Gioods delivery
+// task 4 - Gioods delivery.
 
 function getShippingCost(country) {
 
